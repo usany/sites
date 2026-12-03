@@ -93,15 +93,31 @@ CLI envman
 - repo/variables
 
 Chat
+- repo/bot
+
+# Wheel
+
+Capturescreen
+- capturescreen.khusan.co.kr Render
+ 
+Convertscreen
+- convertscreen.khusan.co.kr Vercel
+
+Qrcode
+- repo/newpage
+
+Resizer
+- repo/resizer
 
 Pdfwriter
-- 
+- needed
 
 Pdfpageremover
-- 
+- made
 
 Pickcolor
--
+- needed
+
 
 This post site and reinvented wheels are deployed to OCI.
 
