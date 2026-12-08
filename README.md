@@ -89,7 +89,7 @@ Qrcode
 Resizer
 - repo/resizer
 
-CLI savetheenv
+CLI save-the-env
 - repo/variables
 
 Chat
