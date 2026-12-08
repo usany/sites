@@ -61,7 +61,7 @@ KHUSAN Press
 - begin.khusan.co.kr Vercel
 - express-d1-app.ckd-qja.workers.dev CloudFlare Workers
 
-Exchange Student
+KHUEARTH Student
 - soil.khusan.co.kr Vercel
 - Django Vercel
 - Node.js Cron Actions
