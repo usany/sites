@@ -66,7 +66,7 @@ KHUEARTH Student
 - Django Vercel
 - Node.js Cron Actions
 
-KHURADIO News
+KHURADIO Casts
 - news.khusan.co.kr Vercel
 - Nest Vercel
 - Node.js+Python Cron Actions
