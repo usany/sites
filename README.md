@@ -76,7 +76,7 @@ Fairytale Fable
 
 Poster
 - poster.khusan.co.kr Vercel
-
+# CLI bundle
 Capturescreen
 - capturescreen.khusan.co.kr Render
 
