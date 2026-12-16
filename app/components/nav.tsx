@@ -32,7 +32,7 @@ export function Navbar({ locale = 'en' }: { locale?: string }) {
                   <Link
                     key={path}
                     href={`/${locale}${path === '/' ? '' : path}`}
-                    className="transition-all hover:text-neutral-800 dark:hover:text-neutral-200 flex align-middle relative py-1 px-2 m-1"
+                    className="hover:text-neutral-800 dark:hover:text-neutral-200 flex align-middle relative py-1 px-2 m-1"
                   >
                     {name}
                   </Link>
@@ -44,7 +44,7 @@ export function Navbar({ locale = 'en' }: { locale?: string }) {
             {MailLink.href && (
               <Link
                 href={MailLink.href}
-                className="transition-all hover:text-neutral-800 dark:hover:text-neutral-200 p-2"
+                className="hover:text-neutral-800 dark:hover:text-neutral-200 p-2"
                 title="Send an email"
                 aria-label="Send an email"
               >
@@ -54,7 +54,7 @@ export function Navbar({ locale = 'en' }: { locale?: string }) {
             {GitHubLink.href && (
               <Link
                 href={GitHubLink.href}
-                className="transition-all hover:text-neutral-800 dark:hover:text-neutral-200 p-2"
+                className="hover:text-neutral-800 dark:hover:text-neutral-200 p-2"
                 target="_blank"
                 rel="noopener noreferrer"
                 title="View the repository on GitHub"
@@ -65,7 +65,7 @@ export function Navbar({ locale = 'en' }: { locale?: string }) {
             )}
             <Link
               href="/rss"
-              className="transition-all hover:text-neutral-800 dark:hover:text-neutral-200 p-2"
+              className="hover:text-neutral-800 dark:hover:text-neutral-200 p-2"
               title="RSS Feed"
               aria-label="Subscribe to RSS feed"
             >

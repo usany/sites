@@ -50,7 +50,7 @@ export function ThemeDropdown() {
         type="button"
         ref={buttonRef}
         onClick={() => setIsOpen(!isOpen)}
-        className="flex items-center gap-2 px-2 py-1 text-sm transition-all hover:text-neutral-800 dark:hover:text-neutral-200"
+        className="flex items-center gap-2 px-2 py-1 text-sm hover:text-neutral-800 dark:hover:text-neutral-200"
         aria-label="Toggle theme menu"
         aria-expanded={isOpen}
       >
@@ -74,7 +74,7 @@ export function ThemeDropdown() {
                   setTheme(t);
                   setIsOpen(false);
                 }}
-                className={`w-full flex items-center gap-3 px-4 py-2 text-sm text-left transition-all ${
+                className={`w-full flex items-center gap-3 px-4 py-2 text-sm text-left ${
                   isActive
                     ? 'bg-neutral-100 dark:bg-neutral-800 font-medium'
                     : 'hover:bg-neutral-50 dark:hover:bg-neutral-900'
