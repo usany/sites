@@ -133,10 +133,10 @@ export async function Projects() {
       {projects.map((project) => (
         <div
           key={project.id}
-          className="group relative border border-neutral-200 dark:border-neutral-700 rounded-xl p-6 bg-white dark:bg-neutral-900 hover:border-neutral-300 dark:hover:border-neutral-600 hover:shadow-md dark:hover:shadow-xl transition-all duration-200"
+          className="group relative border border-neutral-200 dark:border-neutral-700 rounded-xl p-6 bg-white dark:bg-neutral-900 hover:border-neutral-300 dark:hover:border-neutral-600 hover:shadow-md dark:hover:shadow-xl duration-200"
         >
           <div className="mb-4">
-            <h3 className="text-xl font-bold text-neutral-900 dark:text-white mb-2 group-hover:text-neutral-700 dark:group-hover:text-neutral-50 transition-colors">
+            <h3 className="text-xl font-bold text-neutral-900 dark:text-white mb-2 group-hover:text-neutral-700 dark:group-hover:text-neutral-50">
               {project.title}
             </h3>
             <p className="text-neutral-600 dark:text-neutral-400 text-sm leading-relaxed">
@@ -166,12 +166,10 @@ export async function Projects() {
                 href={project.link}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center text-sm font-semibold text-blue-600 dark:text-blue-400 hover:text-blue-700 dark:hover:text-blue-300 transition-colors group/link"
+                className="inline-flex items-center text-sm font-semibold text-blue-600 dark:text-blue-400 hover:text-blue-700 dark:hover:text-blue-300 group/link"
               >
                 <span>Visit</span>
-                <span className="ml-1 group-hover/link:translate-x-1 transition-transform">
-                  →
-                </span>
+                <span className="ml-1 group-hover/link:translate-x-1">→</span>
               </a>
             )}
             {project.github && (
@@ -179,12 +177,10 @@ export async function Projects() {
                 href={project.github}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center text-sm font-semibold text-blue-600 dark:text-blue-400 hover:text-blue-700 dark:hover:text-blue-300 transition-colors group/link"
+                className="inline-flex items-center text-sm font-semibold text-blue-600 dark:text-blue-400 hover:text-blue-700 dark:hover:text-blue-300 group/link"
               >
                 <span>GitHub</span>
-                <span className="ml-1 group-hover/link:translate-x-1 transition-transform">
-                  →
-                </span>
+                <span className="ml-1 group-hover/link:translate-x-1">→</span>
               </a>
             )}
           </div>
