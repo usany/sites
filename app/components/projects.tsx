@@ -133,7 +133,7 @@ export async function Projects() {
       {projects.map((project) => (
         <div
           key={project.id}
-          className="group relative border border-neutral-200 dark:border-neutral-700 rounded-xl p-6 bg-white dark:bg-neutral-900 hover:border-neutral-300 dark:hover:border-neutral-600 hover:shadow-md dark:hover:shadow-xl duration-200"
+          className="group relative border border-neutral-200 dark:border-neutral-700 rounded-xl p-6 bg-white dark:bg-neutral-900 hover:border-neutral-300 dark:hover:border-neutral-600 hover:shadow-md dark:hover:shadow-xl"
         >
           <div className="mb-4">
             <h3 className="text-xl font-bold text-neutral-900 dark:text-white mb-2 group-hover:text-neutral-700 dark:group-hover:text-neutral-50">
