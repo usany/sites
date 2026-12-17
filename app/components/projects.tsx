@@ -95,6 +95,17 @@ const projects: Project[] = [
   },
   {
     id: 'project-8',
+    title: 'KHUSAN Guides-쿠우산 가이드',
+    description: {
+      en: 'KHUSAN guide documentation',
+      ko: '쿠우산 가이드 문서',
+    },
+    tags: ['Next.js', 'React', 'TypeScript'],
+    link: 'https://begin.khusan.co.kr',
+    github: 'https://github.com',
+  },
+  {
+    id: 'project-9',
     title: 'Screenshots Capture-스크린샷 캡처',
     description: {
       en: 'Project Reinventing the Wheels [Code Name: Cinnamon]',
@@ -109,7 +120,7 @@ const projects: Project[] = [
     github: 'https://github.com',
   },
   {
-    id: 'project-9',
+    id: 'project-10',
     title: 'Merge Markdown to PDF-마크다운을 PDF로 합치기',
     description: {
       en: 'Merge multiple markdown files into one PDF file.',
