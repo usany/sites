@@ -193,12 +193,8 @@ const groups: { title: LocalizedText; ids: string[] }[] = [
     ],
   },
   {
-    title: { en: 'Screenshots', ko: '스크린샷' },
-    ids: ['project-9'],
-  },
-  {
-    title: { en: 'Merge', ko: '병합' },
-    ids: ['project-10'],
+    title: { en: 'Tools', ko: '도구' },
+    ids: ['project-9', 'project-10'],
   },
 ];
 
