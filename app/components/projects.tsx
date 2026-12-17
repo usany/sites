@@ -13,12 +13,6 @@ interface Project {
   github?: string;
 }
 
-const techStack: LocalizedText[] = [
-  { en: 'Next.js', ko: 'Next.js' },
-  { en: 'React', ko: 'React' },
-  { en: 'TypeScript', ko: 'TypeScript' },
-];
-
 const projects: Project[] = [
   {
     id: 'project-1',
@@ -69,7 +63,12 @@ const projects: Project[] = [
       en: 'KHU exchange student information',
       ko: 'KHU 교환학생 정보',
     },
-    tags: techStack,
+    tags: [
+      { en: 'Umbrella & parasol sharing', ko: '우산, 양산 공유' },
+      { en: 'Real-time chat', ko: '실시간 채팅' },
+      { en: 'Points & ranking', ko: '포인트 적립 랭킹' },
+      { en: 'Umbrella gallery SNS', ko: '우산 갤러리 SNS' },
+    ],
     link: 'https://soil.khusan.co.kr',
     github: 'https://github.com',
   },
@@ -80,7 +79,12 @@ const projects: Project[] = [
       en: 'KHU news podcast',
       ko: 'KHU 뉴스 팟캐스트',
     },
-    tags: techStack,
+    tags: [
+      { en: 'Umbrella & parasol sharing', ko: '우산, 양산 공유' },
+      { en: 'Real-time chat', ko: '실시간 채팅' },
+      { en: 'Points & ranking', ko: '포인트 적립 랭킹' },
+      { en: 'Umbrella gallery SNS', ko: '우산 갤러리 SNS' },
+    ],
     link: 'https://news.khusan.co.kr',
     github: 'https://github.com',
   },
@@ -91,7 +95,12 @@ const projects: Project[] = [
       en: 'KHUSAN Rabbit and Tortoise',
       ko: '쿠우산 토끼와 거북이',
     },
-    tags: techStack,
+    tags: [
+      { en: 'Umbrella & parasol sharing', ko: '우산, 양산 공유' },
+      { en: 'Real-time chat', ko: '실시간 채팅' },
+      { en: 'Points & ranking', ko: '포인트 적립 랭킹' },
+      { en: 'Umbrella gallery SNS', ko: '우산 갤러리 SNS' },
+    ],
     link: 'https://folk.khusan.co.kr',
     github: 'https://github.com',
   },
@@ -102,7 +111,12 @@ const projects: Project[] = [
       en: 'KHUSAN guide documentation',
       ko: '쿠우산 가이드 문서',
     },
-    tags: techStack,
+    tags: [
+      { en: 'Umbrella & parasol sharing', ko: '우산, 양산 공유' },
+      { en: 'Real-time chat', ko: '실시간 채팅' },
+      { en: 'Points & ranking', ko: '포인트 적립 랭킹' },
+      { en: 'Umbrella gallery SNS', ko: '우산 갤러리 SNS' },
+    ],
     link: 'https://begin.khusan.co.kr',
     github: 'https://github.com',
   },
@@ -113,7 +127,12 @@ const projects: Project[] = [
       en: 'KHUSAN guide documentation',
       ko: '쿠우산 가이드 문서',
     },
-    tags: techStack,
+    tags: [
+      { en: 'Umbrella & parasol sharing', ko: '우산, 양산 공유' },
+      { en: 'Real-time chat', ko: '실시간 채팅' },
+      { en: 'Points & ranking', ko: '포인트 적립 랭킹' },
+      { en: 'Umbrella gallery SNS', ko: '우산 갤러리 SNS' },
+    ],
     link: 'https://begin.khusan.co.kr',
     github: 'https://github.com',
   },
@@ -128,7 +147,12 @@ const projects: Project[] = [
       en: 'There are many screen capture SaaS. However this one is mine.',
       ko: '많은 스크린샷 캡처 SaaS가 있습니다. 하지만 이것은 제 것입니다.',
     },
-    tags: techStack,
+    tags: [
+      { en: 'Umbrella & parasol sharing', ko: '우산, 양산 공유' },
+      { en: 'Real-time chat', ko: '실시간 채팅' },
+      { en: 'Points & ranking', ko: '포인트 적립 랭킹' },
+      { en: 'Umbrella gallery SNS', ko: '우산 갤러리 SNS' },
+    ],
     link: 'https://capturescreen.khusan.co.kr',
     github: 'https://github.com',
   },
@@ -143,7 +167,12 @@ const projects: Project[] = [
       en: 'There are many screen capture SaaS. However this one is mine.',
       ko: '많은 PDF 병합 웹 서비스가 있습니다. 하지만 이것은 제 것입니다.',
     },
-    tags: techStack,
+    tags: [
+      { en: 'Umbrella & parasol sharing', ko: '우산, 양산 공유' },
+      { en: 'Real-time chat', ko: '실시간 채팅' },
+      { en: 'Points & ranking', ko: '포인트 적립 랭킹' },
+      { en: 'Umbrella gallery SNS', ko: '우산 갤러리 SNS' },
+    ],
     link: 'https://convertscreen.khusan.co.kr',
     github: 'https://github.com',
   },
