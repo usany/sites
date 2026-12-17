@@ -214,7 +214,7 @@ const groups: { title: LocalizedText; ids: string[] }[] = [
   },
   {
     title: { en: 'Tools', ko: '도구' },
-    ids: ['project-9', 'project-10'],
+    ids: ['project-9', 'project-10', 'project-11'],
   },
 ];
 
