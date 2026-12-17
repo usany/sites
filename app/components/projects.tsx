@@ -178,64 +178,99 @@ const projects: Project[] = [
   },
 ];
 
+const groups: { title: LocalizedText; ids: string[] }[] = [
+  {
+    title: { en: 'KHU Campus Services', ko: 'KHU 캠퍼스 서비스' },
+    ids: [
+      'project-1',
+      'project-2',
+      'project-3',
+      'project-4',
+      'project-5',
+      'project-6',
+      'project-7',
+      'project-8',
+    ],
+  },
+  {
+    title: { en: 'Screenshots', ko: '스크린샷' },
+    ids: ['project-9'],
+  },
+  {
+    title: { en: 'Merge', ko: '병합' },
+    ids: ['project-10'],
+  },
+];
+
 export function Projects({ language }: { language: 'en' | 'ko' }) {
   return (
-    <div className="grid gap-6">
-      {projects.map((project) => (
-        <div
-          key={project.id}
-          className="group relative border border-neutral-200 dark:border-neutral-700 rounded-xl p-6 bg-white dark:bg-neutral-900 hover:border-neutral-300 dark:hover:border-neutral-600 hover:shadow-md dark:hover:shadow-xl"
-        >
-          <div className="mb-4">
-            <h3 className="text-xl font-bold text-neutral-900 dark:text-white mb-2 group-hover:text-neutral-700 dark:group-hover:text-neutral-50">
-              {project.title}
-            </h3>
-            <p className="text-neutral-600 dark:text-neutral-400 text-sm leading-relaxed">
-              {project.description[language]}
-            </p>
-            {project.subdescription && (
-              <p className="text-neutral-500 dark:text-neutral-500 text-sm leading-relaxed mt-2">
-                {project.subdescription[language]}
-              </p>
-            )}
-          </div>
+    <div className="grid gap-12">
+      {groups.map((group) => (
+        <section key={group.title.en} className="grid gap-6">
+          <h2 className="text-sm font-semibold uppercase tracking-wider text-neutral-500 dark:text-neutral-400">
+            {group.title[language]}
+          </h2>
+          <div className="grid gap-6">
+            {group.ids
+              .flatMap((id) => projects.filter((project) => project.id === id))
+              .map((project) => (
+                <div
+                  key={project.id}
+                  className="group relative border border-neutral-200 dark:border-neutral-700 rounded-xl p-6 bg-white dark:bg-neutral-900 hover:border-neutral-300 dark:hover:border-neutral-600 hover:shadow-md dark:hover:shadow-xl"
+                >
+                  <div className="mb-4">
+                    <h3 className="text-xl font-bold text-neutral-900 dark:text-white mb-2 group-hover:text-neutral-700 dark:group-hover:text-neutral-50">
+                      {project.title}
+                    </h3>
+                    <p className="text-neutral-600 dark:text-neutral-400 text-sm leading-relaxed">
+                      {project.description[language]}
+                    </p>
+                    {project.subdescription && (
+                      <p className="text-neutral-500 dark:text-neutral-500 text-sm leading-relaxed mt-2">
+                        {project.subdescription[language]}
+                      </p>
+                    )}
+                  </div>
 
-          <div className="flex flex-wrap gap-2 mb-4">
-            {project.tags.map((tag) => (
-              <span
-                key={tag.en}
-                className="inline-flex items-center bg-blue-50 dark:bg-blue-950 text-blue-700 dark:text-blue-300 px-3 py-1.5 rounded-full text-xs font-semibold border border-blue-200 dark:border-blue-800"
-              >
-                {tag[language]}
-              </span>
-            ))}
-          </div>
+                  <div className="flex flex-wrap gap-2 mb-4">
+                    {project.tags.map((tag) => (
+                      <span
+                        key={tag.en}
+                        className="inline-flex items-center bg-blue-50 dark:bg-blue-950 text-blue-700 dark:text-blue-300 px-3 py-1.5 rounded-full text-xs font-semibold border border-blue-200 dark:border-blue-800"
+                      >
+                        {tag[language]}
+                      </span>
+                    ))}
+                  </div>
 
-          <div className="flex gap-4">
-            {project.link && (
-              <a
-                href={project.link}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center text-sm font-semibold text-blue-600 dark:text-blue-400 hover:text-blue-700 dark:hover:text-blue-300 group/link"
-              >
-                <span>Visit</span>
-                <span className="ml-1 group-hover/link:translate-x-1">→</span>
-              </a>
-            )}
-            {project.github && (
-              <a
-                href={project.github}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center text-sm font-semibold text-blue-600 dark:text-blue-400 hover:text-blue-700 dark:hover:text-blue-300 group/link"
-              >
-                <span>GitHub</span>
-                <span className="ml-1 group-hover/link:translate-x-1">→</span>
-              </a>
-            )}
+                  <div className="flex gap-4">
+                    {project.link && (
+                      <a
+                        href={project.link}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-flex items-center text-sm font-semibold text-blue-600 dark:text-blue-400 hover:text-blue-700 dark:hover:text-blue-300 group/link"
+                      >
+                        <span>Visit</span>
+                        <span className="ml-1 group-hover/link:translate-x-1">→</span>
+                      </a>
+                    )}
+                    {project.github && (
+                      <a
+                        href={project.github}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-flex items-center text-sm font-semibold text-blue-600 dark:text-blue-400 hover:text-blue-700 dark:hover:text-blue-300 group/link"
+                      >
+                        <span>GitHub</span>
+                        <span className="ml-1 group-hover/link:translate-x-1">→</span>
+                      </a>
+                    )}
+                  </div>
+                </div>
+              ))}
           </div>
-        </div>
+        </section>
       ))}
     </div>
   );
