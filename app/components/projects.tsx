@@ -84,7 +84,7 @@ const projects: Project[] = [
   },
   {
     id: 'project-7',
-    title: 'KHUSAN Guides-쿠우산 가이드',
+    title: 'KHUSAN Docs-쿠우산 문서',
     description: {
       en: 'KHUSAN guide documentation',
       ko: '쿠우산 가이드 문서',
@@ -95,7 +95,7 @@ const projects: Project[] = [
   },
   {
     id: 'project-8',
-    title: 'KHUSAN Guides-쿠우산 가이드',
+    title: 'KHUSAN Bot-쿠우산 봇',
     description: {
       en: 'KHUSAN guide documentation',
       ko: '쿠우산 가이드 문서',
