@@ -1,5 +1,3 @@
-import { getPreferredLanguage } from '@/lib/language';
-
 interface LocalizedText {
   en: string;
   ko: string;
@@ -10,10 +8,16 @@ interface Project {
   title: string;
   description: LocalizedText;
   subdescription?: LocalizedText;
-  tags: string[];
+  tags: LocalizedText[];
   link?: string;
   github?: string;
 }
+
+const techStack: LocalizedText[] = [
+  { en: 'Next.js', ko: 'Next.js' },
+  { en: 'React', ko: 'React' },
+  { en: 'TypeScript', ko: 'TypeScript' },
+];
 
 const projects: Project[] = [
   {
@@ -23,7 +27,12 @@ const projects: Project[] = [
       en: 'KHU campus umbrella sharing platform',
       ko: 'KHU 캠퍼스 우산 공유 플랫폼',
     },
-    tags: ['우산, 양산 공유', '실시간 채팅', '포인트 적립 랭킹', '우산 갤러리 SNS'],
+    tags: [
+      { en: 'Umbrella & parasol sharing', ko: '우산, 양산 공유' },
+      { en: 'Real-time chat', ko: '실시간 채팅' },
+      { en: 'Points & ranking', ko: '포인트 적립 랭킹' },
+      { en: 'Umbrella gallery SNS', ko: '우산 갤러리 SNS' },
+    ],
     link: 'https://khusan.co.kr',
     github: 'https://github.com',
   },
@@ -34,7 +43,11 @@ const projects: Project[] = [
       en: 'KHU campus bus notifications',
       ko: 'KHU 캠퍼스 버스 알림',
     },
-    tags: ['교내 진입 버스', '캠퍼스 셔틀버스', '통학버스'],
+    tags: [
+      { en: 'Campus entry bus', ko: '교내 진입 버스' },
+      { en: 'Campus shuttle bus', ko: '캠퍼스 셔틀버스' },
+      { en: 'Commuter bus', ko: '통학버스' },
+    ],
     link: 'https://bus.khusan.co.kr',
     github: 'https://github.com',
   },
@@ -45,7 +58,7 @@ const projects: Project[] = [
       en: 'KHU campus cafeteria menus',
       ko: 'KHU 캠퍼스 식당 메뉴',
     },
-    tags: ['식단 이미지'],
+    tags: [{ en: 'Meal images', ko: '식단 이미지' }],
     link: 'https://cookie.khusan.co.kr',
     github: 'https://github.com',
   },
@@ -56,7 +69,7 @@ const projects: Project[] = [
       en: 'KHU exchange student information',
       ko: 'KHU 교환학생 정보',
     },
-    tags: ['Next.js', 'React', 'TypeScript'],
+    tags: techStack,
     link: 'https://soil.khusan.co.kr',
     github: 'https://github.com',
   },
@@ -67,7 +80,7 @@ const projects: Project[] = [
       en: 'KHU news podcast',
       ko: 'KHU 뉴스 팟캐스트',
     },
-    tags: ['Next.js', 'React', 'TypeScript'],
+    tags: techStack,
     link: 'https://news.khusan.co.kr',
     github: 'https://github.com',
   },
@@ -78,7 +91,7 @@ const projects: Project[] = [
       en: 'KHUSAN Rabbit and Tortoise',
       ko: '쿠우산 토끼와 거북이',
     },
-    tags: ['Next.js', 'React', 'TypeScript'],
+    tags: techStack,
     link: 'https://folk.khusan.co.kr',
     github: 'https://github.com',
   },
@@ -89,7 +102,7 @@ const projects: Project[] = [
       en: 'KHUSAN guide documentation',
       ko: '쿠우산 가이드 문서',
     },
-    tags: ['Next.js', 'React', 'TypeScript'],
+    tags: techStack,
     link: 'https://begin.khusan.co.kr',
     github: 'https://github.com',
   },
@@ -100,7 +113,7 @@ const projects: Project[] = [
       en: 'KHUSAN guide documentation',
       ko: '쿠우산 가이드 문서',
     },
-    tags: ['Next.js', 'React', 'TypeScript'],
+    tags: techStack,
     link: 'https://begin.khusan.co.kr',
     github: 'https://github.com',
   },
@@ -115,7 +128,7 @@ const projects: Project[] = [
       en: 'There are many screen capture SaaS. However this one is mine.',
       ko: '많은 스크린샷 캡처 SaaS가 있습니다. 하지만 이것은 제 것입니다.',
     },
-    tags: ['Next.js', 'React', 'TypeScript'],
+    tags: techStack,
     link: 'https://capturescreen.khusan.co.kr',
     github: 'https://github.com',
   },
@@ -130,15 +143,13 @@ const projects: Project[] = [
       en: 'There are many screen capture SaaS. However this one is mine.',
       ko: '많은 PDF 병합 웹 서비스가 있습니다. 하지만 이것은 제 것입니다.',
     },
-    tags: ['Next.js', 'React', 'TypeScript'],
+    tags: techStack,
     link: 'https://convertscreen.khusan.co.kr',
     github: 'https://github.com',
   },
 ];
 
-export async function Projects() {
-  const language = (await getPreferredLanguage()) as 'en' | 'ko';
-
+export function Projects({ language }: { language: 'en' | 'ko' }) {
   return (
     <div className="grid gap-6">
       {projects.map((project) => (
@@ -163,10 +174,10 @@ export async function Projects() {
           <div className="flex flex-wrap gap-2 mb-4">
             {project.tags.map((tag) => (
               <span
-                key={tag}
+                key={tag.en}
                 className="inline-flex items-center bg-blue-50 dark:bg-blue-950 text-blue-700 dark:text-blue-300 px-3 py-1.5 rounded-full text-xs font-semibold border border-blue-200 dark:border-blue-800"
               >
-                {tag}
+                {tag[language]}
               </span>
             ))}
           </div>
