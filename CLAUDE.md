@@ -7,11 +7,11 @@ without waiting to be asked. Follow these rules:
 
 - Use Conventional Commits format: `<type>(<scope>): <description>` where type is one of
   `feat`, `fix`, `refactor`, `perf`, `docs`, `test`, `build`, `chore`, `style`.
-- Commit at every coherent checkpoint: a fix that typechecks, a finished feature
-  increment, a config/dependency change, or before a risky refactor.
+- Commit only once per task: make a single commit when the work is finished, not
+  intermediate checkpoint commits along the way.
 - Read the diff before committing (`git diff` / `git status --porcelain`).
 - Stage with `git add -A` (respects `.gitignore`).
-- One logical change per commit — split unrelated changes into separate commits.
+- Put all of the task's changes in that one commit — do not split them into multiple commits.
 - Never commit a broken state (failing tests or builds).
 - Refuse to commit likely secrets: `.env`, `.env.*`, `*.pem`, `*.key`, `id_rsa*`,
   `credentials*`, `secrets*`, `*.p12`, `.npmrc`, `.netrc`, or any API keys/tokens/private
