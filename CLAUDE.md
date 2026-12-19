@@ -19,3 +19,14 @@ without waiting to be asked. Follow these rules:
 - Do not force-push, do not amend already-pushed commits, do not use `--no-verify` to
   bypass failing hooks.
 - Push only if the user explicitly asked to push.
+
+## Reverting changes
+
+When asked to revert a change, use `git reset` and `git restore` instead of `git revert`:
+
+- Undo commits with `git reset` (`--soft`/`--mixed` to keep changes, `--hard` only after
+  confirming nothing else would be lost).
+- Discard working-tree or staged file changes with `git restore` (`--staged` to unstage).
+- Check `git status` before running anything destructive.
+- If the commit has already been pushed, ask the user first — resetting would require a
+  force-push, which the rules above forbid.
