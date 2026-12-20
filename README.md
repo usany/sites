@@ -76,6 +76,10 @@ Fairytale Fable
 
 Poster
 - poster.khusan.co.kr Vercel
+
+Chat
+- repo/recommend
+
 # CLI bundle
 Capturescreen
 - capturescreen.khusan.co.kr Render
@@ -91,9 +95,6 @@ Resizer
 
 CLI envman
 - repo/variables
-
-Chat
-- repo/bot
 
 # Wheel
 
