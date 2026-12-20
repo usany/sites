@@ -122,7 +122,7 @@ const projects: Project[] = [
   },
   {
     id: 'project-8',
-    title: 'KHUSAN Bot-쿠우산 봇',
+    title: 'KHUSAN Recommend-쿠우산 전공 탐색',
     description: {
       en: 'KHUSAN guide documentation',
       ko: '쿠우산 가이드 문서',
@@ -133,7 +133,7 @@ const projects: Project[] = [
       { en: 'Points & ranking', ko: '포인트 적립 랭킹' },
       { en: 'Umbrella gallery SNS', ko: '우산 갤러리 SNS' },
     ],
-    link: 'https://begin.khusan.co.kr',
+    link: 'https://recommend.khusan.co.kr',
     github: 'https://github.com',
   },
   {
