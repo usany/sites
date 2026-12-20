@@ -58,7 +58,7 @@ const projects: Project[] = [
   },
   {
     id: 'project-4',
-    title: 'KHU Exchange Student Info-KHU 교환학생 정보',
+    title: 'KHUEARTH-교환학생 정보 탐색',
     description: {
       en: 'KHU exchange student information',
       ko: 'KHU 교환학생 정보',
@@ -74,7 +74,7 @@ const projects: Project[] = [
   },
   {
     id: 'project-5',
-    title: 'KHU News Podcast-KHU 뉴스 팟캐스트',
+    title: 'KHURADIO-뉴스 팟캐스트',
     description: {
       en: 'KHU news podcast',
       ko: 'KHU 뉴스 팟캐스트',

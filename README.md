@@ -71,14 +71,14 @@ KHURADIO Broadcasts
 - Nest Vercel
 - Node.js+Python Cron Actions
 
+Chat
+- repo/recommend
+
 Fairytale Fable
 - folk.khusan.co.kr Vercel
 
 Poster
 - poster.khusan.co.kr Vercel
-
-Chat
-- repo/recommend
 
 # CLI bundle wheel
 Capturescreen
@@ -93,14 +93,15 @@ Qrcode
 Resizer
 - repo/resizer
 
+Pdfpageremover
+- made
+
 CLI envman
 - repo/variables
 
 Pdfwriter
 - needed
 
-Pdfpageremover
-- made
 
 Pickcolor
 - needed
