@@ -80,7 +80,7 @@ Poster
 Chat
 - repo/recommend
 
-# CLI bundle
+# CLI bundle wheel
 Capturescreen
 - capturescreen.khusan.co.kr Render
 
@@ -96,20 +96,6 @@ Resizer
 CLI envman
 - repo/variables
 
-# Wheel
-
-Capturescreen
-- capturescreen.khusan.co.kr Render
- 
-Convertscreen
-- convertscreen.khusan.co.kr Vercel
-
-Qrcode
-- repo/newpage
-
-Resizer
-- repo/resizer
-
 Pdfwriter
 - needed
 
@@ -118,14 +104,3 @@ Pdfpageremover
 
 Pickcolor
 - needed
-
-
-This post site and reinvented wheels are deployed to OCI.
-
-* post: https://poster.khusan.co.kr
-* capturescreen: https://capturescreen.khusan.co.kr/
-* convertscreen: https://convertscreen.khusan.co.kr/
-* urlqrcode: repo/newpage
-* resizescreen:
-* pdfwriter:
-* pdfpageremover:
