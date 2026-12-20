@@ -90,7 +90,7 @@ const projects: Project[] = [
   },
   {
     id: 'project-6',
-    title: 'KHUSAN Rabbit and Tortoise-쿠우산 토끼와 거북이',
+    title: 'KHUSAN Fable Rabbit and Tortoise-쿠우산 토끼와 거북이',
     description: {
       en: 'KHUSAN Rabbit and Tortoise',
       ko: '쿠우산 토끼와 거북이',
