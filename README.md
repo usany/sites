@@ -57,10 +57,6 @@ KHUKIE
 - cookie.khusan.co.kr Vercel
 - Python Cron Actions
 
-KHUSAN Press
-- begin.khusan.co.kr Vercel
-- express-d1-app.ckd-qja.workers.dev CloudFlare Workers
-
 KHUEARTH Student
 - soil.khusan.co.kr Vercel
 - Django Vercel
@@ -72,15 +68,18 @@ KHURADIO Broadcasts
 - Node.js+Python Cron Actions
 
 Chat
-- repo/recommend
+- recommend.khusan.co.kr Vercel
+- recommend-mcp.ckd-qja.workers.dev CloudFlare Workers
+ 
+KHUSAN Press
+- begin.khusan.co.kr Vercel
+- express-d1-app.ckd-qja.workers.dev CloudFlare Workers
+
+# CLI bundle wheel
 
 Fairytale Fable
 - folk.khusan.co.kr Vercel
 
-Poster
-- poster.khusan.co.kr Vercel
-
-# CLI bundle wheel
 Capturescreen
 - capturescreen.khusan.co.kr Render
 
@@ -104,3 +103,6 @@ Pdfwriter
 
 Pickcolor
 - needed
+
+Poster
+- poster.khusan.co.kr Vercel
