@@ -189,7 +189,7 @@ const projects: Project[] = [
       { en: 'Points & ranking', ko: '포인트 적립 랭킹' },
       { en: 'Umbrella gallery SNS', ko: '우산 갤러리 SNS' },
     ],
-    link: 'https://convertscreen.khusan.co.kr',
+    link: 'https://poster.khusan.co.kr',
     github: 'https://github.com',
   },
   // {
