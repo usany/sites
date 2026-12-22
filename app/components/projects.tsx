@@ -163,25 +163,21 @@ const projects: Project[] = [
       en: 'Project Reinventing the Wheels [Code Name: Cinnamon]',
       ko: '프로젝트 바퀴의 재발명 [코드명: Cinnamon]',
     },
-    subdescription: {
-      en: 'There are many screen capture SaaS. However this one is mine.',
-      ko: '많은 스크린샷 캡처 SaaS가 있습니다. 하지만 이것은 제 것입니다.',
-    },
     tags: [
       { en: 'Umbrella & parasol sharing', ko: '우산, 양산 공유' },
       { en: 'Real-time chat', ko: '실시간 채팅' },
       { en: 'Points & ranking', ko: '포인트 적립 랭킹' },
       { en: 'Umbrella gallery SNS', ko: '우산 갤러리 SNS' },
     ],
-    link: 'https://capturescreen.khusan.co.kr',
+    link: 'https://poster.khusan.co.kr',
     github: 'https://github.com',
   },
   {
     id: 'project-11',
-    title: 'Merge Markdown to PDF-마크다운을 PDF로 합치기',
+    title: 'Identity page-신원 페이지',
     description: {
-      en: 'Merge multiple markdown files into one PDF file.',
-      ko: '마크다운 파일을 하나로 합치기.',
+      en: 'The current page.',
+      ko: '현재 페이지.',
     },
     subdescription: {
       en: 'There are many screen capture SaaS. However this one is mine.',
@@ -196,6 +192,26 @@ const projects: Project[] = [
     link: 'https://convertscreen.khusan.co.kr',
     github: 'https://github.com',
   },
+  // {
+  //   id: 'project-11',
+  //   title: 'Merge Markdown to PDF-마크다운을 PDF로 합치기',
+  //   description: {
+  //     en: 'Merge multiple markdown files into one PDF file.',
+  //     ko: '마크다운 파일을 하나로 합치기.',
+  //   },
+  //   subdescription: {
+  //     en: 'There are many screen capture SaaS. However this one is mine.',
+  //     ko: '많은 PDF 병합 웹 서비스가 있습니다. 하지만 이것은 제 것입니다.',
+  //   },
+  //   tags: [
+  //     { en: 'Umbrella & parasol sharing', ko: '우산, 양산 공유' },
+  //     { en: 'Real-time chat', ko: '실시간 채팅' },
+  //     { en: 'Points & ranking', ko: '포인트 적립 랭킹' },
+  //     { en: 'Umbrella gallery SNS', ko: '우산 갤러리 SNS' },
+  //   ],
+  //   link: 'https://convertscreen.khusan.co.kr',
+  //   github: 'https://github.com',
+  // },
 ];
 
 const groups: { title: LocalizedText; ids: string[] }[] = [
@@ -207,14 +223,13 @@ const groups: { title: LocalizedText; ids: string[] }[] = [
       'project-3',
       'project-4',
       'project-5',
-      'project-6',
-      'project-7',
       'project-8',
+      'project-7',
     ],
   },
   {
     title: { en: 'Tools', ko: '도구' },
-    ids: ['project-9', 'project-10', 'project-11'],
+    ids: ['project-9', 'project-10', 'project-6', 'project-11'],
   },
 ];
 
