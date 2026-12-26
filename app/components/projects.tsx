@@ -106,7 +106,7 @@ const projects: Project[] = [
   },
   {
     id: 'project-7',
-    title: 'KHUSAN Platformdocs-쿠우산 플랫폼독스',
+    title: 'KHUSAN PlatformDocs-쿠우산 플랫폼독스',
     description: {
       en: 'KHUSAN guide documentation',
       ko: '쿠우산 가이드 문서',
